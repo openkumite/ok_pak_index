@@ -38,8 +38,10 @@ jobs:
           git switch -qc "$branch"
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$title" index.json
           git push -q origin "$branch"
-          gh pr create --title "$title" --body "New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here." --head "$branch"
-          gh pr merge "$branch" --squash --delete-branch
+          body="New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here."
+          # (what could not be merged is tried again by the next run, from the start)
+          gh pr create --title "$title" --body "$body" --head "$branch" && gh pr merge "$branch" --squash --delete-branch ||
+            { git push -q origin ":$branch"; exit 1; }
       - name: A builder that could not be read
         if: steps.update.outcome == 'failure'
         run: exit 1
