@@ -3,37 +3,125 @@
     {
       "id": "bloody_roar",
       "repo": "openkumite/ok_bloody_roar_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 5127419,
+          "sha256": "e60631acf9255e3fae8e4293f4261bf78b7a432b936b557fa62ae602920ed309",
+          "games": [
+            "Bloody Roar",
+            "Bloody Roar 2",
+            "Bloody Roar 3"
+          ],
+          "url": "https://github.com/openkumite/ok_bloody_roar_pak_builder/releases/download/v0.1.0/bloody_roar.builder",
+          "web": "https://download.openkumiteengine.dev/builders/e60631acf9255e3fae8e4293f4261bf78b7a432b936b557fa62ae602920ed309.builder"
+        }
+      ]
     },
     {
       "id": "crossfight",
       "repo": "openkumite/ok_crossfight_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 12616481,
+          "sha256": "57a63c775479e26b5f402fe1ce7257791661ffbd096d369a8d96e1e66f9c90d6",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.1.0/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/57a63c775479e26b5f402fe1ce7257791661ffbd096d369a8d96e1e66f9c90d6.builder"
+        }
+      ]
     },
     {
       "id": "doa2",
       "repo": "openkumite/ok_doa2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 2447024,
+          "sha256": "7b9d63449bb65e20f14de2ae717da085c10d6970ec332fb2b4eb80fe8a5b84ef",
+          "games": [
+            "Dead or Alive 2 Hardcore"
+          ],
+          "url": "https://github.com/openkumite/ok_doa2_pak_builder/releases/download/v0.1.0/doa2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7b9d63449bb65e20f14de2ae717da085c10d6970ec332fb2b4eb80fe8a5b84ef.builder"
+        }
+      ]
     },
     {
       "id": "soulcalibur2",
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1548422,
+          "sha256": "59e61db0ae4cfc5f4da7b1551d3ebdc742c338280264e11917ea71a4e46f8ccf",
+          "games": [
+            "Soulcalibur II"
+          ],
+          "url": "https://github.com/openkumite/ok_soulcalibur2_pak_builder/releases/download/v0.1.0/soulcalibur2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/59e61db0ae4cfc5f4da7b1551d3ebdc742c338280264e11917ea71a4e46f8ccf.builder"
+        }
+      ]
     },
     {
       "id": "tekken",
       "repo": "openkumite/ok_tekken_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 8369877,
+          "sha256": "2163b718158eb018759cfebb6bd543415838a490ff915488a9056f173e0996ad",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.0/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/2163b718158eb018759cfebb6bd543415838a490ff915488a9056f173e0996ad.builder"
+        }
+      ]
     },
     {
       "id": "tobal2",
       "repo": "openkumite/ok_tobal2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1395906,
+          "sha256": "3bdf2791a17af9c501c9f253adb81f116bcf22af8fe45ad4e94fed18a07b2701",
+          "games": [
+            "Tobal 2"
+          ],
+          "url": "https://github.com/openkumite/ok_tobal2_pak_builder/releases/download/v0.1.0/tobal2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/3bdf2791a17af9c501c9f253adb81f116bcf22af8fe45ad4e94fed18a07b2701.builder"
+        }
+      ]
     },
     {
       "id": "vf4",
       "repo": "openkumite/ok_vf4_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 2737790,
+          "sha256": "0e85c675bf619e99350f6b62fca6046389354e4105fbafc820928d23a8e7506a",
+          "games": [
+            "Virtua Fighter 4 Evolution"
+          ],
+          "url": "https://github.com/openkumite/ok_vf4_pak_builder/releases/download/v0.1.0/vf4.builder",
+          "web": "https://download.openkumiteengine.dev/builders/0e85c675bf619e99350f6b62fca6046389354e4105fbafc820928d23a8e7506a.builder"
+        }
+      ]
     }
   ]
 }
