@@ -7,6 +7,7 @@ files themselves are GitHub releases of the builders' own repositories; `web` is
 - **A new version** comes by itself: a workflow finds the release, checks its file, and merges a pull request.
 - **A new builder** is a pull request that adds its `id`, its `repo` and `"releases": []` to `index.json`, in the order of
   the ids. Its versions follow by themselves.
-- **A published version never changes.** To withdraw one, delete its release, then its entry here.
+- **A published version never changes.** To withdraw one, delete its release, then its entry here: the
+  check of that pull request fails, to be merged knowingly.
 
 An index of your own is the same file at any address: set it in OpenKumite, PAK BUILDERS, INDEX URL.
