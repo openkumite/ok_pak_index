@@ -1,0 +1,39 @@
+{
+  "builders": [
+    {
+      "id": "bloody_roar",
+      "repo": "openkumite/ok_bloody_roar_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "crossfight",
+      "repo": "openkumite/ok_crossfight_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "doa2",
+      "repo": "openkumite/ok_doa2_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "soulcalibur2",
+      "repo": "openkumite/ok_soulcalibur2_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "tekken",
+      "repo": "openkumite/ok_tekken_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "tobal2",
+      "repo": "openkumite/ok_tobal2_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "vf4",
+      "repo": "openkumite/ok_vf4_pak_builder",
+      "releases": []
+    }
+  ]
+}

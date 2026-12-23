@@ -1,0 +1,45 @@
+# Adds the new releases of the builders in the index: a pull request of its own, checked and merged here. Every half
+# hour, or by hand (Actions, update, Run workflow) right after a release.
+name: update
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      # (GitHub stops the schedule of a repository without commits for 60 days: this starts the count again)
+      - run: gh workflow enable update.yml
+      - id: update
+        continue-on-error: true
+        run: ./index.sh update | tee "$RUNNER_TEMP/added"
+        shell: bash
+      # (a pull request made here starts no workflow: its check is this step)
+      - name: Pull request
+        run: |
+          git diff --quiet -- index.json && exit 0
+          git show HEAD:index.json > "$RUNNER_TEMP/old.json"
+          ./index.sh check "$RUNNER_TEMP/old.json"
+          branch="update-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          title="Add $(paste -sd, "$RUNNER_TEMP/added" | sed 's/,/, /g')"
+          git switch -qc "$branch"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$title" index.json
+          git push -q origin "$branch"
+          gh pr create --title "$title" --body "New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here." --head "$branch"
+          gh pr merge "$branch" --squash --delete-branch
+      - name: A builder that could not be read
+        if: steps.update.outcome == 'failure'
+        run: exit 1
