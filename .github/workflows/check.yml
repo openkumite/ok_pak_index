@@ -1,8 +1,9 @@
 # A pull request may add builders and versions; what changes or takes away a published one fails here.
-# It runs main's script and workflow, never the pull request's, and only reads the pull request's index.json.
+# The script is main's, not the pull request's: only its index.json, as it would be merged, is read. (A pull request
+# that changes this file can still make itself pass: look at the files it changes.)
 name: check
 
-on: pull_request_target
+on: pull_request
 
 permissions:
   contents: read
@@ -11,14 +12,14 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      # (the pull request merged into main; its first parent is main)
       - uses: actions/checkout@v7
         with:
+          fetch-depth: 2
           persist-credentials: false
-      - env:
-          NUMBER: ${{ github.event.pull_request.number }}
-        run: |
+      - run: |
+          cp index.json "$RUNNER_TEMP/new.json"
+          git checkout -q HEAD^1
           cp index.json "$RUNNER_TEMP/old.json"
-          git fetch -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" "refs/pull/$NUMBER/head"
-          git show FETCH_HEAD:index.json > "$RUNNER_TEMP/new.json"
-          cat "$RUNNER_TEMP/new.json" > index.json
+          cp "$RUNNER_TEMP/new.json" index.json
           ./index.sh check "$RUNNER_TEMP/old.json"
