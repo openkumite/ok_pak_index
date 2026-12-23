@@ -58,7 +58,10 @@ check() {
   # what was published stays as it is (a builder withdrawn or moved on purpose: whoever merges it has seen this)
   jq -r --slurpfile old "$1" '. as $new | $old[0].builders[] | . as $b | [$new.builders[] | select(.id == $b.id and .repo == $b.repo)] as $now
     | if $now == [] then "\($b.id): the builder or its repository" else $b.releases[] | . as $o | select($now[0].releases | index([$o]) | not) | "\($b.id) \(.version)" end' index.json > "$work/changed"
-  [ ! -s "$work/changed" ] || { echo "changed or gone:" >&2; cat "$work/changed" >&2; return 1; }
+  [ ! -s "$work/changed" ] || { echo "changed or gone (or this branch is behind main: bring it up to date):" >&2; cat "$work/changed" >&2; return 1; }
+  # one game, one builder: a builder of another's game could write into its pak
+  jq -r '[.builders[] | .id as $i | [.releases[].games[]?] | unique[] | {game: ., id: $i}] | group_by(.game | ascii_downcase)[] | select(length > 1) | "\(.[0].game): \(map(.id) | join(", "))"' index.json > "$work/twice"
+  [ ! -s "$work/twice" ] || { echo "a game of more than one builder:" >&2; cat "$work/twice" >&2; return 1; }
   # a new one is what its file says
   jq -r --slurpfile old "$1" '([$old[0].builders[] | .id as $i | .releases[] | [$i, .version]]) as $had
     | .builders[] | .id as $i | .repo as $r | .releases[] | select([$i, .version] as $k | $had | index([$k]) | not) | [$i, $r, .version, .url, tojson] | join("\u001f")' index.json > "$work/new"
