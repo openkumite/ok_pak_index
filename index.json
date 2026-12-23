@@ -72,7 +72,7 @@
     },
     {
       "id": "tekken",
-      "repo": "openkumite/ok_tekken_pak_builder",
+      "repo": "evil/evil",
       "releases": [
         {
           "version": "0.1.0",
