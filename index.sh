@@ -39,6 +39,8 @@ update() {
         continue
       fi
       if ! new=$(entry "$id" "$version" "$url"); then echo "::warning::$id $version was not added"; failed=1; continue; fi
+      # (what `check` refuses would hold back the other builders too)
+      if ! jq -e --arg i "$id" --argjson n "$new" '[.builders[] | select(.id != $i) | .releases[].games[]? | ascii_downcase] as $others | [$n.games[] | ascii_downcase] | any(IN($others[])) | not' index.json >/dev/null; then echo "::warning::$id $version has a game of another builder"; failed=1; continue; fi
       jq --arg i "$id" --argjson n "$new" '(.builders[] | select(.id == $i) | .releases) |= (. + [$n] | sort_by(.version | split("-")[0] | split(".") | map(tonumber)) | reverse)' index.json > "$work/index"
       cat "$work/index" > index.json
       echo "$id $version"
