@@ -5,6 +5,19 @@
       "repo": "openkumite/ok_bloody_roar_pak_builder",
       "releases": [
         {
+          "version": "0.1.1",
+          "api": 1,
+          "size": 5170922,
+          "sha256": "23cece21dc636b40981b91f60cbedc380b0663d4abf86055257b4acd8c46662b",
+          "games": [
+            "Bloody Roar",
+            "Bloody Roar 2",
+            "Bloody Roar 3"
+          ],
+          "url": "https://github.com/openkumite/ok_bloody_roar_pak_builder/releases/download/v0.1.1/bloody_roar.builder",
+          "web": "https://download.openkumiteengine.dev/builders/23cece21dc636b40981b91f60cbedc380b0663d4abf86055257b4acd8c46662b.builder"
+        },
+        {
           "version": "0.1.0",
           "api": 1,
           "size": 5127419,
