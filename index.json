@@ -5,6 +5,19 @@
       "repo": "openkumite/ok_bloody_roar_pak_builder",
       "releases": [
         {
+          "version": "0.1.2",
+          "api": 1,
+          "size": 5170786,
+          "sha256": "92e8cc554e278e88aae7c2ff53f4ce23311593755485dae90245d2877eb47d3b",
+          "games": [
+            "Bloody Roar",
+            "Bloody Roar 2",
+            "Bloody Roar 3"
+          ],
+          "url": "https://github.com/openkumite/ok_bloody_roar_pak_builder/releases/download/v0.1.2/bloody_roar.builder",
+          "web": "https://download.openkumiteengine.dev/builders/92e8cc554e278e88aae7c2ff53f4ce23311593755485dae90245d2877eb47d3b.builder"
+        },
+        {
           "version": "0.1.1",
           "api": 1,
           "size": 5170922,
@@ -98,6 +111,19 @@
       "id": "tekken",
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
+        {
+          "version": "0.1.2",
+          "api": 1,
+          "size": 8380881,
+          "sha256": "8a2bffdba6a8f4cff4abd1954c7babaeae7468c7036f55c0cbdd331494c17465",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.2/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/8a2bffdba6a8f4cff4abd1954c7babaeae7468c7036f55c0cbdd331494c17465.builder"
+        },
         {
           "version": "0.1.1",
           "api": 1,
