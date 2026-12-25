@@ -11,6 +11,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: write
+  checks: read
 
 concurrency: update
 
@@ -27,7 +28,6 @@ jobs:
         continue-on-error: true
         run: ./index.sh update | tee "$RUNNER_TEMP/added"
         shell: bash
-      # (a pull request made here starts no workflow: its check is this step)
       - name: Pull request
         run: |
           git diff --quiet -- index.json && exit 0
@@ -39,8 +39,19 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$title" index.json
           git push -q origin "$branch"
           body="New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here."
+          # Its check first: merged at once, the branch is gone before the check starts, which then fails. (GitHub may
+          # start none for a pull request made here: after two minutes the check above is enough.)
+          checked() {
+            for _ in $(seq 24); do
+              sleep 5
+              case "$(gh pr checks "$branch" --json bucket -q '.[].bucket')" in
+                *fail* | *cancel*) return 1 ;;
+                pass) return 0 ;;
+              esac
+            done
+          }
           # (what could not be merged is tried again by the next run, from the start)
-          gh pr create --title "$title" --body "$body" --head "$branch" && gh pr merge "$branch" --squash --delete-branch ||
+          gh pr create --title "$title" --body "$body" --head "$branch" && checked && gh pr merge "$branch" --squash --delete-branch ||
             { git push -q origin ":$branch"; exit 1; }
       - name: A builder that could not be read
         if: steps.update.outcome == 'failure'
