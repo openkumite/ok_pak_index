@@ -27,7 +27,8 @@ jobs:
         continue-on-error: true
         run: ./index.sh update | tee "$RUNNER_TEMP/added"
         shell: bash
-      # (a pull request made here starts no workflow: its check is this step)
+      # (its check is this step. One started by GitHub would wait for a person's approval, and fail at the merge without
+      # it: [skip ci] starts none)
       - name: Pull request
         run: |
           git diff --quiet -- index.json && exit 0
@@ -36,11 +37,11 @@ jobs:
           branch="update-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           title="Add $(paste -sd, "$RUNNER_TEMP/added" | sed 's/,/, /g')"
           git switch -qc "$branch"
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$title" index.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$title" -m "[skip ci]" index.json
           git push -q origin "$branch"
           body="New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here."
           # (what could not be merged is tried again by the next run, from the start)
-          gh pr create --title "$title" --body "$body" --head "$branch" && gh pr merge "$branch" --squash --delete-branch ||
+          gh pr create --title "$title" --body "$body" --head "$branch" && gh pr merge "$branch" --squash --delete-branch --body "" ||
             { git push -q origin ":$branch"; exit 1; }
       - name: A builder that could not be read
         if: steps.update.outcome == 'failure'
