@@ -41,7 +41,7 @@ jobs:
           git push -q origin "$branch"
           body="New releases. \`index.sh check\` passed: each file has the size, the SHA-256 and the version written here."
           # (what could not be merged is tried again by the next run, from the start)
-          gh pr create --title "$title" --body "$body" --head "$branch" && gh pr merge "$branch" --squash --delete-branch --body "" ||
+          gh pr create --title "$title" --body "$body" --head "$branch" --base trial-update && gh pr merge "$branch" --squash --delete-branch --body "" ||
             { git push -q origin ":$branch"; exit 1; }
       - name: A builder that could not be read
         if: steps.update.outcome == 'failure'
