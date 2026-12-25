@@ -51,7 +51,7 @@ jobs:
             done
           }
           # (what could not be merged is tried again by the next run, from the start)
-          gh pr create --title "$title" --body "$body" --head "$branch" && checked && gh pr merge "$branch" --squash --delete-branch ||
+          gh pr create --title "$title" --body "$body" --head "$branch" --base trial-update && checked && gh pr merge "$branch" --squash --delete-branch ||
             { git push -q origin ":$branch"; exit 1; }
       - name: A builder that could not be read
         if: steps.update.outcome == 'failure'
