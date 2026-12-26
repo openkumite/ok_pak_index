@@ -318,6 +318,17 @@
       "repo": "openkumite/ok_vf4_pak_builder",
       "releases": [
         {
+          "version": "0.1.2",
+          "api": 1,
+          "size": 2786764,
+          "sha256": "d31f536d65e38f146bb93d74dc1e747409c7d7d2e09bd3acd8720746bca54bc9",
+          "games": [
+            "Virtua Fighter 4 Evolution"
+          ],
+          "url": "https://github.com/openkumite/ok_vf4_pak_builder/releases/download/v0.1.2/vf4.builder",
+          "web": "https://download.openkumiteengine.dev/builders/d31f536d65e38f146bb93d74dc1e747409c7d7d2e09bd3acd8720746bca54bc9.builder"
+        },
+        {
           "version": "0.1.1",
           "api": 1,
           "size": 2727380,
