@@ -180,6 +180,17 @@
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
         {
+          "version": "0.1.3",
+          "api": 1,
+          "size": 1875572,
+          "sha256": "40052ce48c93b0c4dca9cea309aa028f0af04d750803ad438e0924efe72f804c",
+          "games": [
+            "Soulcalibur II"
+          ],
+          "url": "https://github.com/openkumite/ok_soulcalibur2_pak_builder/releases/download/v0.1.3/soulcalibur2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/40052ce48c93b0c4dca9cea309aa028f0af04d750803ad438e0924efe72f804c.builder"
+        },
+        {
           "version": "0.1.2",
           "api": 1,
           "size": 1702758,
