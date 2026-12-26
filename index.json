@@ -279,6 +279,17 @@
       "repo": "openkumite/ok_tobal2_pak_builder",
       "releases": [
         {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1828546,
+          "sha256": "9d15585bbbc16d7cbca76ea46321af3e551160878ce7cc6552fe9b5f8f01aad8",
+          "games": [
+            "Tobal 2"
+          ],
+          "url": "https://github.com/openkumite/ok_tobal2_pak_builder/releases/download/v0.3.0/tobal2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9d15585bbbc16d7cbca76ea46321af3e551160878ce7cc6552fe9b5f8f01aad8.builder"
+        },
+        {
           "version": "0.2.0",
           "api": 1,
           "size": 1426208,
