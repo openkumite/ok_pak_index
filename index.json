@@ -230,6 +230,19 @@
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
         {
+          "version": "0.1.9",
+          "api": 1,
+          "size": 8557973,
+          "sha256": "9eb6fadc4d7dc87cbb8e3b88c062fc643b90e0dc2d500d336cf9c415d304990b",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.9/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9eb6fadc4d7dc87cbb8e3b88c062fc643b90e0dc2d500d336cf9c415d304990b.builder"
+        },
+        {
           "version": "0.1.8",
           "api": 1,
           "size": 8551051,
