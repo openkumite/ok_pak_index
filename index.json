@@ -245,6 +245,11 @@
       ]
     },
     {
+      "id": "kofmi2",
+      "repo": "openkumite/ok_kofmi2_pak_builder",
+      "releases": []
+    },
+    {
       "id": "soulcalibur2",
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
