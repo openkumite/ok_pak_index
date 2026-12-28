@@ -111,6 +111,11 @@
       ]
     },
     {
+      "id": "bushido_blade2",
+      "repo": "openkumite/ok_bushido_blade2_pak_builder",
+      "releases": []
+    },
+    {
       "id": "crossfight",
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
