@@ -264,7 +264,19 @@
     {
       "id": "rivalschools",
       "repo": "openkumite/ok_rivalschools_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1774975,
+          "sha256": "c357afa6f8a900ce2a23d1e8bee03877b4f9a713827da93b81a44e3ed925def9",
+          "games": [
+            "Rival Schools: United by Fate"
+          ],
+          "url": "https://github.com/openkumite/ok_rivalschools_pak_builder/releases/download/v0.1.0/rivalschools.builder",
+          "web": "https://download.openkumiteengine.dev/builders/c357afa6f8a900ce2a23d1e8bee03877b4f9a713827da93b81a44e3ed925def9.builder"
+        }
+      ]
     },
     {
       "id": "soulcalibur2",
@@ -503,7 +515,19 @@
     {
       "id": "tekken5",
       "repo": "openkumite/ok_tekken5_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.6.0",
+          "api": 1,
+          "size": 1814241,
+          "sha256": "3f6b9fb4a1e0626ca62eed73f89233b5e28a9dc8a59f015dff88d66bfda2fde1",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.6.0/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/3f6b9fb4a1e0626ca62eed73f89233b5e28a9dc8a59f015dff88d66bfda2fde1.builder"
+        }
+      ]
     },
     {
       "id": "tobal2",
@@ -569,7 +593,19 @@
     {
       "id": "toshinden2",
       "repo": "openkumite/ok_toshinden2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1588945,
+          "sha256": "5f93530a250364ee27ecfd32734876b753474806575895055e4cda96704a686b",
+          "games": [
+            "Battle Arena Toshinden 2"
+          ],
+          "url": "https://github.com/openkumite/ok_toshinden2_pak_builder/releases/download/v0.3.0/toshinden2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/5f93530a250364ee27ecfd32734876b753474806575895055e4cda96704a686b.builder"
+        }
+      ]
     },
     {
       "id": "vf4",
