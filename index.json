@@ -213,7 +213,19 @@
     {
       "id": "ehrgeiz",
       "repo": "openkumite/ok_ehrgeiz_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1558267,
+          "sha256": "81350d1038ef076582982bdb22fa9c6ce57efebfd75748765cfd0ebf19a3df5b",
+          "games": [
+            "Ehrgeiz"
+          ],
+          "url": "https://github.com/openkumite/ok_ehrgeiz_pak_builder/releases/download/v0.1.0/ehrgeiz.builder",
+          "web": "https://download.openkumiteengine.dev/builders/81350d1038ef076582982bdb22fa9c6ce57efebfd75748765cfd0ebf19a3df5b.builder"
+        }
+      ]
     },
     {
       "id": "soulcalibur2",
