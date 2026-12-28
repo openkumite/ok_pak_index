@@ -113,7 +113,19 @@
     {
       "id": "bushido_blade2",
       "repo": "openkumite/ok_bushido_blade2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1536261,
+          "sha256": "d78e46179a643dc9bd071af3ff4ac02a084b0fbc25cbcc7e19b3754fbd2170e1",
+          "games": [
+            "Bushido Blade 2"
+          ],
+          "url": "https://github.com/openkumite/ok_bushido_blade2_pak_builder/releases/download/v0.1.0/bushido_blade2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/d78e46179a643dc9bd071af3ff4ac02a084b0fbc25cbcc7e19b3754fbd2170e1.builder"
+        }
+      ]
     },
     {
       "id": "crossfight",
