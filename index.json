@@ -113,7 +113,19 @@
     {
       "id": "budokai3",
       "repo": "openkumite/ok_budokai3_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1579200,
+          "sha256": "7841e947e2ffe2529c836e51ec26474f0ffdf76430f86e8170918967459fe499",
+          "games": [
+            "Dragon Ball Z: Budokai 3"
+          ],
+          "url": "https://github.com/openkumite/ok_budokai3_pak_builder/releases/download/v0.1.0/budokai3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7841e947e2ffe2529c836e51ec26474f0ffdf76430f86e8170918967459fe499.builder"
+        }
+      ]
     },
     {
       "id": "bushido_blade2",
