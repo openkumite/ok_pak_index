@@ -111,6 +111,11 @@
       ]
     },
     {
+      "id": "budokai3",
+      "repo": "openkumite/ok_budokai3_pak_builder",
+      "releases": []
+    },
+    {
       "id": "bushido_blade2",
       "repo": "openkumite/ok_bushido_blade2_pak_builder",
       "releases": [
@@ -328,6 +333,11 @@
           "web": "https://download.openkumiteengine.dev/builders/c357afa6f8a900ce2a23d1e8bee03877b4f9a713827da93b81a44e3ed925def9.builder"
         }
       ]
+    },
+    {
+      "id": "sfex3",
+      "repo": "openkumite/ok_sfex3_pak_builder",
+      "releases": []
     },
     {
       "id": "soulcalibur2",
