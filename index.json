@@ -262,6 +262,16 @@
       ]
     },
     {
+      "id": "lastbronx",
+      "repo": "openkumite/ok_lastbronx_pak_builder",
+      "releases": []
+    },
+    {
+      "id": "mk_deception",
+      "repo": "openkumite/ok_mk_deception_pak_builder",
+      "releases": []
+    },
+    {
       "id": "rivalschools",
       "repo": "openkumite/ok_rivalschools_pak_builder",
       "releases": [
@@ -667,6 +677,11 @@
           "web": "https://download.openkumiteengine.dev/builders/0e85c675bf619e99350f6b62fca6046389354e4105fbafc820928d23a8e7506a.builder"
         }
       ]
+    },
+    {
+      "id": "zero_divide",
+      "repo": "openkumite/ok_zero_divide_pak_builder",
+      "releases": []
     }
   ]
 }
