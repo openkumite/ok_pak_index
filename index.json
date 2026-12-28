@@ -247,7 +247,19 @@
     {
       "id": "kofmi2",
       "repo": "openkumite/ok_kofmi2_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1678137,
+          "sha256": "6769a72900557402471209603a69e88b7c57b8f376fe1f85ecc9c41789d2f8c2",
+          "games": [
+            "The King of Fighters: Maximum Impact 2"
+          ],
+          "url": "https://github.com/openkumite/ok_kofmi2_pak_builder/releases/download/v0.1.0/kofmi2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/6769a72900557402471209603a69e88b7c57b8f376fe1f85ecc9c41789d2f8c2.builder"
+        }
+      ]
     },
     {
       "id": "soulcalibur2",
