@@ -228,6 +228,11 @@
       ]
     },
     {
+      "id": "garouden",
+      "repo": "openkumite/ok_garouden_pak_builder",
+      "releases": []
+    },
+    {
       "id": "soulcalibur2",
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
