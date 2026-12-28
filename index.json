@@ -264,12 +264,36 @@
     {
       "id": "lastbronx",
       "repo": "openkumite/ok_lastbronx_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1621467,
+          "sha256": "834ab219f14227d7e6e07dfe89904ea3545e91d937b4c7cfd694c5265a3e424c",
+          "games": [
+            "Last Bronx"
+          ],
+          "url": "https://github.com/openkumite/ok_lastbronx_pak_builder/releases/download/v0.3.0/lastbronx.builder",
+          "web": "https://download.openkumiteengine.dev/builders/834ab219f14227d7e6e07dfe89904ea3545e91d937b4c7cfd694c5265a3e424c.builder"
+        }
+      ]
     },
     {
       "id": "mk_deception",
       "repo": "openkumite/ok_mk_deception_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.4.0",
+          "api": 1,
+          "size": 1583455,
+          "sha256": "7b3eda5244caffe18608cde50cc5ccbdd3cb30e56df9156deef183eadef54db0",
+          "games": [
+            "Mortal Kombat: Deception"
+          ],
+          "url": "https://github.com/openkumite/ok_mk_deception_pak_builder/releases/download/v0.4.0/mk_deception.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7b3eda5244caffe18608cde50cc5ccbdd3cb30e56df9156deef183eadef54db0.builder"
+        }
+      ]
     },
     {
       "id": "rivalschools",
@@ -681,7 +705,19 @@
     {
       "id": "zero_divide",
       "repo": "openkumite/ok_zero_divide_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.4.0",
+          "api": 1,
+          "size": 1585422,
+          "sha256": "92c9d4618ac90ed7915cc37303dd64068d80d1820d2bdf8cdfafe53b3fed415d",
+          "games": [
+            "Zero Divide"
+          ],
+          "url": "https://github.com/openkumite/ok_zero_divide_pak_builder/releases/download/v0.4.0/zero_divide.builder",
+          "web": "https://download.openkumiteengine.dev/builders/92c9d4618ac90ed7915cc37303dd64068d80d1820d2bdf8cdfafe53b3fed415d.builder"
+        }
+      ]
     }
   ]
 }
