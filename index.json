@@ -211,6 +211,11 @@
       ]
     },
     {
+      "id": "ehrgeiz",
+      "repo": "openkumite/ok_ehrgeiz_pak_builder",
+      "releases": []
+    },
+    {
       "id": "soulcalibur2",
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
