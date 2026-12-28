@@ -262,6 +262,11 @@
       ]
     },
     {
+      "id": "rivalschools",
+      "repo": "openkumite/ok_rivalschools_pak_builder",
+      "releases": []
+    },
+    {
       "id": "soulcalibur2",
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
@@ -496,6 +501,11 @@
       ]
     },
     {
+      "id": "tekken5",
+      "repo": "openkumite/ok_tekken5_pak_builder",
+      "releases": []
+    },
+    {
       "id": "tobal2",
       "repo": "openkumite/ok_tobal2_pak_builder",
       "releases": [
@@ -555,6 +565,11 @@
           "web": "https://download.openkumiteengine.dev/builders/3bdf2791a17af9c501c9f253adb81f116bcf22af8fe45ad4e94fed18a07b2701.builder"
         }
       ]
+    },
+    {
+      "id": "toshinden2",
+      "repo": "openkumite/ok_toshinden2_pak_builder",
+      "releases": []
     },
     {
       "id": "vf4",
