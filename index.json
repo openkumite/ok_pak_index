@@ -247,7 +247,19 @@
     {
       "id": "doa3",
       "repo": "openkumite/ok_doa3_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.1.0",
+          "api": 1,
+          "size": 1844759,
+          "sha256": "7624ca5d2f95fa57cf13efac6ff7517a82ee7d59afcea8896272834eb3c66e8f",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.1.0/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7624ca5d2f95fa57cf13efac6ff7517a82ee7d59afcea8896272834eb3c66e8f.builder"
+        }
+      ]
     },
     {
       "id": "ehrgeiz",
@@ -309,6 +321,17 @@
       "id": "kofmi2",
       "repo": "openkumite/ok_kofmi2_pak_builder",
       "releases": [
+        {
+          "version": "0.3.1",
+          "api": 1,
+          "size": 1720677,
+          "sha256": "e749b4875503493695c6f925f12340eb89f3a870818e45a7417ef1bd379baa35",
+          "games": [
+            "The King of Fighters: Maximum Impact 2"
+          ],
+          "url": "https://github.com/openkumite/ok_kofmi2_pak_builder/releases/download/v0.3.1/kofmi2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/e749b4875503493695c6f925f12340eb89f3a870818e45a7417ef1bd379baa35.builder"
+        },
         {
           "version": "0.3.0",
           "api": 1,
