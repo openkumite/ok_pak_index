@@ -245,6 +245,11 @@
       ]
     },
     {
+      "id": "doa3",
+      "repo": "openkumite/ok_doa3_pak_builder",
+      "releases": []
+    },
+    {
       "id": "ehrgeiz",
       "repo": "openkumite/ok_ehrgeiz_pak_builder",
       "releases": [
