@@ -115,6 +115,17 @@
       "repo": "openkumite/ok_budokai3_pak_builder",
       "releases": [
         {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 1643158,
+          "sha256": "e0e820cc652e671c2c98841655a89405444ea84ed8f3fb0f5777774b8147276c",
+          "games": [
+            "Dragon Ball Z: Budokai 3"
+          ],
+          "url": "https://github.com/openkumite/ok_budokai3_pak_builder/releases/download/v0.2.0/budokai3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/e0e820cc652e671c2c98841655a89405444ea84ed8f3fb0f5777774b8147276c.builder"
+        },
+        {
           "version": "0.1.0",
           "api": 1,
           "size": 1579200,
@@ -131,6 +142,28 @@
       "id": "bushido_blade2",
       "repo": "openkumite/ok_bushido_blade2_pak_builder",
       "releases": [
+        {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1584748,
+          "sha256": "6f859aaebac96d8a2858777a281c3aca9bf9324aa01d383495b16a3794e7d721",
+          "games": [
+            "Bushido Blade 2"
+          ],
+          "url": "https://github.com/openkumite/ok_bushido_blade2_pak_builder/releases/download/v0.3.0/bushido_blade2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/6f859aaebac96d8a2858777a281c3aca9bf9324aa01d383495b16a3794e7d721.builder"
+        },
+        {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 1543216,
+          "sha256": "723ef760a97c64bfb3b70a24a78935530ef3f46f54aba72afd3ad70820817ed3",
+          "games": [
+            "Bushido Blade 2"
+          ],
+          "url": "https://github.com/openkumite/ok_bushido_blade2_pak_builder/releases/download/v0.2.0/bushido_blade2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/723ef760a97c64bfb3b70a24a78935530ef3f46f54aba72afd3ad70820817ed3.builder"
+        },
         {
           "version": "0.1.0",
           "api": 1,
@@ -248,6 +281,17 @@
       "id": "doa3",
       "repo": "openkumite/ok_doa3_pak_builder",
       "releases": [
+        {
+          "version": "0.1.1",
+          "api": 1,
+          "size": 1871958,
+          "sha256": "82080953d13f0b824d32e1d58f70b88dc191edc836a04792ab07bc76ba57305a",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.1.1/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/82080953d13f0b824d32e1d58f70b88dc191edc836a04792ab07bc76ba57305a.builder"
+        },
         {
           "version": "0.1.0",
           "api": 1,
@@ -399,6 +443,17 @@
       "id": "mk_deception",
       "repo": "openkumite/ok_mk_deception_pak_builder",
       "releases": [
+        {
+          "version": "0.5.0",
+          "api": 1,
+          "size": 1814958,
+          "sha256": "443581dcd23ff2c178e21687ea4a27a7ecc2602e727d192f96406c41942c6ca9",
+          "games": [
+            "Mortal Kombat: Deception"
+          ],
+          "url": "https://github.com/openkumite/ok_mk_deception_pak_builder/releases/download/v0.5.0/mk_deception.builder",
+          "web": "https://download.openkumiteengine.dev/builders/443581dcd23ff2c178e21687ea4a27a7ecc2602e727d192f96406c41942c6ca9.builder"
+        },
         {
           "version": "0.4.0",
           "api": 1,
