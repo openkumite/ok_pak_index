@@ -249,6 +249,17 @@
       "repo": "openkumite/ok_ehrgeiz_pak_builder",
       "releases": [
         {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1810364,
+          "sha256": "3c8d01bfd25f5b9746a0fba19e45d668db37c52222668c2a8cbc86fc1e84c30b",
+          "games": [
+            "Ehrgeiz"
+          ],
+          "url": "https://github.com/openkumite/ok_ehrgeiz_pak_builder/releases/download/v0.3.0/ehrgeiz.builder",
+          "web": "https://download.openkumiteengine.dev/builders/3c8d01bfd25f5b9746a0fba19e45d668db37c52222668c2a8cbc86fc1e84c30b.builder"
+        },
+        {
           "version": "0.1.0",
           "api": 1,
           "size": 1558267,
@@ -265,6 +276,17 @@
       "id": "garouden",
       "repo": "openkumite/ok_garouden_pak_builder",
       "releases": [
+        {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 2124066,
+          "sha256": "b6e3e70c944db4c4972ec72583b0fe11dae3e2336a8716210fc6383fb87dfe88",
+          "games": [
+            "Garouden Breakblow: Fist or Twist"
+          ],
+          "url": "https://github.com/openkumite/ok_garouden_pak_builder/releases/download/v0.2.0/garouden.builder",
+          "web": "https://download.openkumiteengine.dev/builders/b6e3e70c944db4c4972ec72583b0fe11dae3e2336a8716210fc6383fb87dfe88.builder"
+        },
         {
           "version": "0.1.0",
           "api": 1,
@@ -283,6 +305,28 @@
       "repo": "openkumite/ok_kofmi2_pak_builder",
       "releases": [
         {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1721456,
+          "sha256": "ec082dfc5b8c0cc3f3a396a7c8871b571196939c7c17f73981038918607da5df",
+          "games": [
+            "The King of Fighters: Maximum Impact 2"
+          ],
+          "url": "https://github.com/openkumite/ok_kofmi2_pak_builder/releases/download/v0.3.0/kofmi2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/ec082dfc5b8c0cc3f3a396a7c8871b571196939c7c17f73981038918607da5df.builder"
+        },
+        {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 1696577,
+          "sha256": "110ef1ebf006473ccb7cad1a2ccd682a34943787167831d235a49d4688292db9",
+          "games": [
+            "The King of Fighters: Maximum Impact 2"
+          ],
+          "url": "https://github.com/openkumite/ok_kofmi2_pak_builder/releases/download/v0.2.0/kofmi2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/110ef1ebf006473ccb7cad1a2ccd682a34943787167831d235a49d4688292db9.builder"
+        },
+        {
           "version": "0.1.0",
           "api": 1,
           "size": 1678137,
@@ -299,6 +343,17 @@
       "id": "lastbronx",
       "repo": "openkumite/ok_lastbronx_pak_builder",
       "releases": [
+        {
+          "version": "0.4.0",
+          "api": 1,
+          "size": 1666044,
+          "sha256": "9bf3fc290edbb61b06adcb45977b334ba758b9268c0d66dcd26e05b1b3905bd9",
+          "games": [
+            "Last Bronx"
+          ],
+          "url": "https://github.com/openkumite/ok_lastbronx_pak_builder/releases/download/v0.4.0/lastbronx.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9bf3fc290edbb61b06adcb45977b334ba758b9268c0d66dcd26e05b1b3905bd9.builder"
+        },
         {
           "version": "0.3.0",
           "api": 1,
@@ -333,6 +388,17 @@
       "id": "rivalschools",
       "repo": "openkumite/ok_rivalschools_pak_builder",
       "releases": [
+        {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 1854698,
+          "sha256": "e6d449c18ce1f92811ca8f9b068bd3f1dd8ab68fb93c0245aaba19d27bfe1954",
+          "games": [
+            "Rival Schools: United by Fate"
+          ],
+          "url": "https://github.com/openkumite/ok_rivalschools_pak_builder/releases/download/v0.2.0/rivalschools.builder",
+          "web": "https://download.openkumiteengine.dev/builders/e6d449c18ce1f92811ca8f9b068bd3f1dd8ab68fb93c0245aaba19d27bfe1954.builder"
+        },
         {
           "version": "0.1.0",
           "api": 1,
@@ -590,6 +656,17 @@
       "repo": "openkumite/ok_tekken5_pak_builder",
       "releases": [
         {
+          "version": "0.8.0",
+          "api": 1,
+          "size": 2829544,
+          "sha256": "9696571b00062745372754b0a12fc9673db30ff628e32c9e0a7df5c62281da1f",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.8.0/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9696571b00062745372754b0a12fc9673db30ff628e32c9e0a7df5c62281da1f.builder"
+        },
+        {
           "version": "0.7.0",
           "api": 1,
           "size": 2070961,
@@ -756,6 +833,17 @@
       "id": "zero_divide",
       "repo": "openkumite/ok_zero_divide_pak_builder",
       "releases": [
+        {
+          "version": "0.6.0",
+          "api": 1,
+          "size": 1646982,
+          "sha256": "067c419fed407027c2fcdaf2b0fa35e3cde197ce4dcee3781f477d7d63f864fc",
+          "games": [
+            "Zero Divide"
+          ],
+          "url": "https://github.com/openkumite/ok_zero_divide_pak_builder/releases/download/v0.6.0/zero_divide.builder",
+          "web": "https://download.openkumiteengine.dev/builders/067c419fed407027c2fcdaf2b0fa35e3cde197ce4dcee3781f477d7d63f864fc.builder"
+        },
         {
           "version": "0.4.0",
           "api": 1,
