@@ -182,6 +182,28 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.1.7",
+          "api": 1,
+          "size": 13935620,
+          "sha256": "e213c69c664ac9c34dee3e7b02e770ec5eb13d110726bcf9f4380744a5ab7e67",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.1.7/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/e213c69c664ac9c34dee3e7b02e770ec5eb13d110726bcf9f4380744a5ab7e67.builder"
+        },
+        {
+          "version": "0.1.6",
+          "api": 1,
+          "size": 13753302,
+          "sha256": "7f679f7ad8d957e49993ea36d5b0c6241777e0f91424881fec471e6ba8cc4143",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.1.6/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7f679f7ad8d957e49993ea36d5b0c6241777e0f91424881fec471e6ba8cc4143.builder"
+        },
+        {
           "version": "0.1.5",
           "api": 1,
           "size": 13355565,
@@ -416,6 +438,17 @@
       "repo": "openkumite/ok_lastbronx_pak_builder",
       "releases": [
         {
+          "version": "0.4.1",
+          "api": 1,
+          "size": 1667793,
+          "sha256": "aa1fa253b392c96d80ca10278b3b05b0790aacb7bb4ae1d09636c1f12e4414d1",
+          "games": [
+            "Last Bronx"
+          ],
+          "url": "https://github.com/openkumite/ok_lastbronx_pak_builder/releases/download/v0.4.1/lastbronx.builder",
+          "web": "https://download.openkumiteengine.dev/builders/aa1fa253b392c96d80ca10278b3b05b0790aacb7bb4ae1d09636c1f12e4414d1.builder"
+        },
+        {
           "version": "0.4.0",
           "api": 1,
           "size": 1666044,
@@ -443,6 +476,17 @@
       "id": "mk_deception",
       "repo": "openkumite/ok_mk_deception_pak_builder",
       "releases": [
+        {
+          "version": "0.5.1",
+          "api": 1,
+          "size": 1825347,
+          "sha256": "a5f0369b05504b0600a4ecbb22222b72297e4a321c488149bdea4a61349a4e6d",
+          "games": [
+            "Mortal Kombat: Deception"
+          ],
+          "url": "https://github.com/openkumite/ok_mk_deception_pak_builder/releases/download/v0.5.1/mk_deception.builder",
+          "web": "https://download.openkumiteengine.dev/builders/a5f0369b05504b0600a4ecbb22222b72297e4a321c488149bdea4a61349a4e6d.builder"
+        },
         {
           "version": "0.5.0",
           "api": 1,
@@ -498,7 +542,19 @@
     {
       "id": "sfex3",
       "repo": "openkumite/ok_sfex3_pak_builder",
-      "releases": []
+      "releases": [
+        {
+          "version": "0.2.0",
+          "api": 1,
+          "size": 1392867,
+          "sha256": "def2b6c9d2c3afe263797783684f02387d924339f8d437dc96a088d300e0a92a",
+          "games": [
+            "Street Fighter EX3"
+          ],
+          "url": "https://github.com/openkumite/ok_sfex3_pak_builder/releases/download/v0.2.0/sfex3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/def2b6c9d2c3afe263797783684f02387d924339f8d437dc96a088d300e0a92a.builder"
+        }
+      ]
     },
     {
       "id": "soulcalibur2",
@@ -576,6 +632,19 @@
       "id": "tekken",
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
+        {
+          "version": "0.1.12",
+          "api": 1,
+          "size": 8619907,
+          "sha256": "499dca6acb804f9df859bc31e4e5d1ec6176a3ecf51024276a5bb83293f918d1",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.12/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/499dca6acb804f9df859bc31e4e5d1ec6176a3ecf51024276a5bb83293f918d1.builder"
+        },
         {
           "version": "0.1.11",
           "api": 1,
