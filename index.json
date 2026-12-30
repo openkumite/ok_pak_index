@@ -204,6 +204,17 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.4.0",
+          "api": 1,
+          "size": 18033493,
+          "sha256": "37cc3453f78f505961a8bd4801745c31fcd11af44a33bb4ff2d78990e4fbd1c7",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.4.0/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/37cc3453f78f505961a8bd4801745c31fcd11af44a33bb4ff2d78990e4fbd1c7.builder"
+        },
+        {
           "version": "0.3.0",
           "api": 1,
           "size": 17610399,
@@ -743,6 +754,19 @@
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
         {
+          "version": "0.1.17",
+          "api": 1,
+          "size": 8653773,
+          "sha256": "5692d8f083824ef65e702bf6086e418bbdedf25f6af4de929bf53679e1c124ff",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.17/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/5692d8f083824ef65e702bf6086e418bbdedf25f6af4de929bf53679e1c124ff.builder"
+        },
+        {
           "version": "0.1.16",
           "api": 1,
           "size": 8637889,
@@ -969,6 +993,17 @@
       "id": "tekken5",
       "repo": "openkumite/ok_tekken5_pak_builder",
       "releases": [
+        {
+          "version": "0.10.0",
+          "api": 1,
+          "size": 4276458,
+          "sha256": "3997010d377fb148c4895dd2aaa409851775af99923536a7b46cb617e3483261",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.10.0/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/3997010d377fb148c4895dd2aaa409851775af99923536a7b46cb617e3483261.builder"
+        },
         {
           "version": "0.9.1",
           "api": 1,
