@@ -392,6 +392,17 @@
       "repo": "openkumite/ok_doa3_pak_builder",
       "releases": [
         {
+          "version": "0.3.0",
+          "api": 1,
+          "size": 1952040,
+          "sha256": "93eab7f703a0496abc2ba98c73994ebed0f70b4283e88b713f4d082ac40cbcfb",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.3.0/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/93eab7f703a0496abc2ba98c73994ebed0f70b4283e88b713f4d082ac40cbcfb.builder"
+        },
+        {
           "version": "0.2.2",
           "api": 1,
           "size": 1914848,
@@ -1099,6 +1110,28 @@
       "repo": "openkumite/ok_tekken5_pak_builder",
       "releases": [
         {
+          "version": "0.11.4",
+          "api": 1,
+          "size": 4538601,
+          "sha256": "9ba9986af0f5522d4a1659b885464a34381ae7ab4b9e5f49dbd0a6f59e2320aa",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.11.4/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9ba9986af0f5522d4a1659b885464a34381ae7ab4b9e5f49dbd0a6f59e2320aa.builder"
+        },
+        {
+          "version": "0.11.3",
+          "api": 1,
+          "size": 4520667,
+          "sha256": "70f188dffcf3bac4f71b159bbce903aef79dd9a2f358c1d812ca7ea85637b144",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.11.3/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/70f188dffcf3bac4f71b159bbce903aef79dd9a2f358c1d812ca7ea85637b144.builder"
+        },
+        {
           "version": "0.11.2",
           "api": 1,
           "size": 4499492,
@@ -1292,6 +1325,28 @@
       "id": "vf4",
       "repo": "openkumite/ok_vf4_pak_builder",
       "releases": [
+        {
+          "version": "0.1.7",
+          "api": 1,
+          "size": 3032435,
+          "sha256": "aa259c3aa92a33862b0b9287dbbc728e8f4528b0df1393f150017879cd950ac4",
+          "games": [
+            "Virtua Fighter 4 Evolution"
+          ],
+          "url": "https://github.com/openkumite/ok_vf4_pak_builder/releases/download/v0.1.7/vf4.builder",
+          "web": "https://download.openkumiteengine.dev/builders/aa259c3aa92a33862b0b9287dbbc728e8f4528b0df1393f150017879cd950ac4.builder"
+        },
+        {
+          "version": "0.1.6",
+          "api": 1,
+          "size": 3020647,
+          "sha256": "f3ce45844da4f850c25028952221b7e31d8c45a49a3f6c700ad62bd66f4ead33",
+          "games": [
+            "Virtua Fighter 4 Evolution"
+          ],
+          "url": "https://github.com/openkumite/ok_vf4_pak_builder/releases/download/v0.1.6/vf4.builder",
+          "web": "https://download.openkumiteengine.dev/builders/f3ce45844da4f850c25028952221b7e31d8c45a49a3f6c700ad62bd66f4ead33.builder"
+        },
         {
           "version": "0.1.5",
           "api": 1,
