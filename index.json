@@ -204,6 +204,17 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.4.2",
+          "api": 1,
+          "size": 18066312,
+          "sha256": "0ca75d3860e42a3fbe0c933bdadbf471fce0bfd9db76306edc885f8772df3074",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.4.2/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/0ca75d3860e42a3fbe0c933bdadbf471fce0bfd9db76306edc885f8772df3074.builder"
+        },
+        {
           "version": "0.4.1",
           "api": 1,
           "size": 18055166,
@@ -369,6 +380,17 @@
       "id": "doa3",
       "repo": "openkumite/ok_doa3_pak_builder",
       "releases": [
+        {
+          "version": "0.2.1",
+          "api": 1,
+          "size": 1904015,
+          "sha256": "21e8389848946c269a21b17ed2249a9604aaf5c1955e0f44cde956b483e59f33",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.2.1/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/21e8389848946c269a21b17ed2249a9604aaf5c1955e0f44cde956b483e59f33.builder"
+        },
         {
           "version": "0.2.0",
           "api": 1,
@@ -547,6 +569,17 @@
       "id": "lastbronx",
       "repo": "openkumite/ok_lastbronx_pak_builder",
       "releases": [
+        {
+          "version": "0.5.0",
+          "api": 1,
+          "size": 1671553,
+          "sha256": "b2409435c8f21543869360d373a9738be6eac7d9920d1e266858c545e3383754",
+          "games": [
+            "Last Bronx"
+          ],
+          "url": "https://github.com/openkumite/ok_lastbronx_pak_builder/releases/download/v0.5.0/lastbronx.builder",
+          "web": "https://download.openkumiteengine.dev/builders/b2409435c8f21543869360d373a9738be6eac7d9920d1e266858c545e3383754.builder"
+        },
         {
           "version": "0.4.1",
           "api": 1,
