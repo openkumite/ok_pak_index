@@ -427,6 +427,17 @@
       "repo": "openkumite/ok_doa3_pak_builder",
       "releases": [
         {
+          "version": "0.5.4",
+          "api": 1,
+          "size": 2069649,
+          "sha256": "03eefb2162592b609ac05b067246c8c6650cee9b97befd9ab627ee1f3ac34c24",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.5.4/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/03eefb2162592b609ac05b067246c8c6650cee9b97befd9ab627ee1f3ac34c24.builder"
+        },
+        {
           "version": "0.5.3",
           "api": 1,
           "size": 2050357,
