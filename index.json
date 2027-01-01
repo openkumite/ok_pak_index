@@ -217,6 +217,17 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.4.8",
+          "api": 1,
+          "size": 18393987,
+          "sha256": "11a933bf6a739663ad45e9957ce260180f1cac9f94ad823046c9794d7e976c0a",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.4.8/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/11a933bf6a739663ad45e9957ce260180f1cac9f94ad823046c9794d7e976c0a.builder"
+        },
+        {
           "version": "0.4.7",
           "api": 1,
           "size": 18390317,
