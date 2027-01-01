@@ -217,6 +217,17 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.5.0",
+          "api": 1,
+          "size": 18442832,
+          "sha256": "4a849715eb544bafc649909f7d8f3566474c8133171b784951fde21f89fc07a3",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.5.0/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/4a849715eb544bafc649909f7d8f3566474c8133171b784951fde21f89fc07a3.builder"
+        },
+        {
           "version": "0.4.9",
           "api": 1,
           "size": 18393081,
@@ -987,6 +998,19 @@
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
         {
+          "version": "0.1.21",
+          "api": 1,
+          "size": 8666962,
+          "sha256": "7d881852cd068dabde2b5367ddbe1bc641e78cca16a814b6ae5a0c87f52c32ca",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.21/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/7d881852cd068dabde2b5367ddbe1bc641e78cca16a814b6ae5a0c87f52c32ca.builder"
+        },
+        {
           "version": "0.1.20",
           "api": 1,
           "size": 8666556,
@@ -1266,6 +1290,17 @@
       "repo": "openkumite/ok_tekken5_pak_builder",
       "releases": [
         {
+          "version": "0.11.7",
+          "api": 1,
+          "size": 4547786,
+          "sha256": "413f4e1b848b25789059ab72d76100a4b92859023389d3f91c7c5e809c138d9f",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.11.7/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/413f4e1b848b25789059ab72d76100a4b92859023389d3f91c7c5e809c138d9f.builder"
+        },
+        {
           "version": "0.11.6",
           "api": 1,
           "size": 4546568,
@@ -1415,6 +1450,17 @@
       "repo": "openkumite/ok_tobal2_pak_builder",
       "releases": [
         {
+          "version": "0.4.1",
+          "api": 1,
+          "size": 1842578,
+          "sha256": "ab8a5748b05e15cd320fa1cca045a22cbc16f354f720962dec1d0de35c4d0ef8",
+          "games": [
+            "Tobal 2"
+          ],
+          "url": "https://github.com/openkumite/ok_tobal2_pak_builder/releases/download/v0.4.1/tobal2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/ab8a5748b05e15cd320fa1cca045a22cbc16f354f720962dec1d0de35c4d0ef8.builder"
+        },
+        {
           "version": "0.4.0",
           "api": 1,
           "size": 1842287,
@@ -1475,6 +1521,17 @@
       "id": "toshinden2",
       "repo": "openkumite/ok_toshinden2_pak_builder",
       "releases": [
+        {
+          "version": "0.3.2",
+          "api": 1,
+          "size": 1598651,
+          "sha256": "851e79a5647e163094c3da2fd245679d0898feb68f0e8bb05de1f6626bca8a68",
+          "games": [
+            "Battle Arena Toshinden 2"
+          ],
+          "url": "https://github.com/openkumite/ok_toshinden2_pak_builder/releases/download/v0.3.2/toshinden2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/851e79a5647e163094c3da2fd245679d0898feb68f0e8bb05de1f6626bca8a68.builder"
+        },
         {
           "version": "0.3.1",
           "api": 1,
