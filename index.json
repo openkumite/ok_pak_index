@@ -1200,6 +1200,17 @@
       "repo": "openkumite/ok_tekken5_pak_builder",
       "releases": [
         {
+          "version": "0.11.6",
+          "api": 1,
+          "size": 4546568,
+          "sha256": "c18b176637f530437de1113b954e8779cfb26ea7df63e18daa1dfbbb8c6d8bb2",
+          "games": [
+            "Tekken 5"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken5_pak_builder/releases/download/v0.11.6/tekken5.builder",
+          "web": "https://download.openkumiteengine.dev/builders/c18b176637f530437de1113b954e8779cfb26ea7df63e18daa1dfbbb8c6d8bb2.builder"
+        },
+        {
           "version": "0.11.5",
           "api": 1,
           "size": 4546183,
