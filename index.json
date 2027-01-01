@@ -5,6 +5,19 @@
       "repo": "openkumite/ok_bloody_roar_pak_builder",
       "releases": [
         {
+          "version": "0.1.8",
+          "api": 1,
+          "size": 5302561,
+          "sha256": "fdee82a919383deb99d12334b010c85e617a282398c40ce1bcab973d40c3be09",
+          "games": [
+            "Bloody Roar",
+            "Bloody Roar 2",
+            "Bloody Roar 3"
+          ],
+          "url": "https://github.com/openkumite/ok_bloody_roar_pak_builder/releases/download/v0.1.8/bloody_roar.builder",
+          "web": "https://download.openkumiteengine.dev/builders/fdee82a919383deb99d12334b010c85e617a282398c40ce1bcab973d40c3be09.builder"
+        },
+        {
           "version": "0.1.7",
           "api": 1,
           "size": 5295903,
@@ -204,6 +217,17 @@
       "repo": "openkumite/ok_crossfight_pak_builder",
       "releases": [
         {
+          "version": "0.4.4",
+          "api": 1,
+          "size": 18197959,
+          "sha256": "23909454da128c3dc30f5cfeb5ef8c9440c17f3be9a7996117749e0c2c281e06",
+          "games": [
+            "Cross-fight"
+          ],
+          "url": "https://github.com/openkumite/ok_crossfight_pak_builder/releases/download/v0.4.4/crossfight.builder",
+          "web": "https://download.openkumiteengine.dev/builders/23909454da128c3dc30f5cfeb5ef8c9440c17f3be9a7996117749e0c2c281e06.builder"
+        },
+        {
           "version": "0.4.3",
           "api": 1,
           "size": 18104188,
@@ -391,6 +415,17 @@
       "id": "doa3",
       "repo": "openkumite/ok_doa3_pak_builder",
       "releases": [
+        {
+          "version": "0.5.2",
+          "api": 1,
+          "size": 2013986,
+          "sha256": "ef383bb503114a0edba17d7a133b2a15e15717d8687cb6d64a50a7f740757674",
+          "games": [
+            "Dead or Alive 3"
+          ],
+          "url": "https://github.com/openkumite/ok_doa3_pak_builder/releases/download/v0.5.2/doa3.builder",
+          "web": "https://download.openkumiteengine.dev/builders/ef383bb503114a0edba17d7a133b2a15e15717d8687cb6d64a50a7f740757674.builder"
+        },
         {
           "version": "0.5.1",
           "api": 1,
