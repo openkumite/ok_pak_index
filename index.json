@@ -1699,6 +1699,17 @@
       "repo": "openkumite/ok_zero_divide_pak_builder",
       "releases": [
         {
+          "version": "0.7.10",
+          "api": 1,
+          "size": 1762877,
+          "sha256": "b9eef4755300b4091b910a481e239844681aa10dd44410ea2944ba635a377de9",
+          "games": [
+            "Zero Divide"
+          ],
+          "url": "https://github.com/openkumite/ok_zero_divide_pak_builder/releases/download/v0.7.10/zero_divide.builder",
+          "web": "https://download.openkumiteengine.dev/builders/b9eef4755300b4091b910a481e239844681aa10dd44410ea2944ba635a377de9.builder"
+        },
+        {
           "version": "0.7.9",
           "api": 1,
           "size": 1757251,
