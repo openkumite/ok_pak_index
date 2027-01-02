@@ -961,6 +961,39 @@
       "repo": "openkumite/ok_soulcalibur2_pak_builder",
       "releases": [
         {
+          "version": "0.1.8",
+          "api": 1,
+          "size": 1902642,
+          "sha256": "8205ab22bfa2fcc0039fd2812ddc2fd35fc8d19638dbbcb203c3cad69791aa11",
+          "games": [
+            "Soulcalibur II"
+          ],
+          "url": "https://github.com/openkumite/ok_soulcalibur2_pak_builder/releases/download/v0.1.8/soulcalibur2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/8205ab22bfa2fcc0039fd2812ddc2fd35fc8d19638dbbcb203c3cad69791aa11.builder"
+        },
+        {
+          "version": "0.1.7",
+          "api": 1,
+          "size": 1902587,
+          "sha256": "25fa1e3e090b2ed8b7b0209184b94e7d3edb41680a2bd6b023c481c4e4ccde4a",
+          "games": [
+            "Soulcalibur II"
+          ],
+          "url": "https://github.com/openkumite/ok_soulcalibur2_pak_builder/releases/download/v0.1.7/soulcalibur2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/25fa1e3e090b2ed8b7b0209184b94e7d3edb41680a2bd6b023c481c4e4ccde4a.builder"
+        },
+        {
+          "version": "0.1.6",
+          "api": 1,
+          "size": 1901592,
+          "sha256": "a5638983a5bdf53eb23fa5d67078f98c3c69a3005e63175ec82899ff7918f031",
+          "games": [
+            "Soulcalibur II"
+          ],
+          "url": "https://github.com/openkumite/ok_soulcalibur2_pak_builder/releases/download/v0.1.6/soulcalibur2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/a5638983a5bdf53eb23fa5d67078f98c3c69a3005e63175ec82899ff7918f031.builder"
+        },
+        {
           "version": "0.1.5",
           "api": 1,
           "size": 1876297,
@@ -1032,6 +1065,19 @@
       "id": "tekken",
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
+        {
+          "version": "0.1.23",
+          "api": 1,
+          "size": 8667704,
+          "sha256": "dddfc6190cd645efe55d8077dfcca835fe1c964291341eefcdc89485197b34de",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.23/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/dddfc6190cd645efe55d8077dfcca835fe1c964291341eefcdc89485197b34de.builder"
+        },
         {
           "version": "0.1.22",
           "api": 1,
