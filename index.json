@@ -5,6 +5,19 @@
       "repo": "openkumite/ok_bloody_roar_pak_builder",
       "releases": [
         {
+          "version": "0.1.9",
+          "api": 1,
+          "size": 5302245,
+          "sha256": "9ae700c9defbfae955f2eab26f18a0c070566ea5fba2e02305b17e30565b74d3",
+          "games": [
+            "Bloody Roar",
+            "Bloody Roar 2",
+            "Bloody Roar 3"
+          ],
+          "url": "https://github.com/openkumite/ok_bloody_roar_pak_builder/releases/download/v0.1.9/bloody_roar.builder",
+          "web": "https://download.openkumiteengine.dev/builders/9ae700c9defbfae955f2eab26f18a0c070566ea5fba2e02305b17e30565b74d3.builder"
+        },
+        {
           "version": "0.1.8",
           "api": 1,
           "size": 5302561,
@@ -1009,6 +1022,19 @@
       "repo": "openkumite/ok_tekken_pak_builder",
       "releases": [
         {
+          "version": "0.1.22",
+          "api": 1,
+          "size": 8666437,
+          "sha256": "f12017f06f81fd9937415e2813b6d95cc8ad4f0f09563fbaf4b1cdf87a93df7d",
+          "games": [
+            "Tekken 3",
+            "Tekken Tag Tournament",
+            "Tekken 4"
+          ],
+          "url": "https://github.com/openkumite/ok_tekken_pak_builder/releases/download/v0.1.22/tekken.builder",
+          "web": "https://download.openkumiteengine.dev/builders/f12017f06f81fd9937415e2813b6d95cc8ad4f0f09563fbaf4b1cdf87a93df7d.builder"
+        },
+        {
           "version": "0.1.21",
           "api": 1,
           "size": 8666962,
@@ -1543,6 +1569,17 @@
       "id": "toshinden2",
       "repo": "openkumite/ok_toshinden2_pak_builder",
       "releases": [
+        {
+          "version": "0.5.6",
+          "api": 1,
+          "size": 1914281,
+          "sha256": "bca765e71109be3dffa0b2aef1a7a9cf3503da9aba14fd5abb2ada99acbed1ec",
+          "games": [
+            "Battle Arena Toshinden 2"
+          ],
+          "url": "https://github.com/openkumite/ok_toshinden2_pak_builder/releases/download/v0.5.6/toshinden2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/bca765e71109be3dffa0b2aef1a7a9cf3503da9aba14fd5abb2ada99acbed1ec.builder"
+        },
         {
           "version": "0.5.5",
           "api": 1,
