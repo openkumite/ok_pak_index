@@ -1522,6 +1522,28 @@
       "repo": "openkumite/ok_toshinden2_pak_builder",
       "releases": [
         {
+          "version": "0.5.1",
+          "api": 1,
+          "size": 1906459,
+          "sha256": "726e8792eaeeaf7902d954e92b0350ff15c4c9d31b2461e8cb212e9fc29ec769",
+          "games": [
+            "Battle Arena Toshinden 2"
+          ],
+          "url": "https://github.com/openkumite/ok_toshinden2_pak_builder/releases/download/v0.5.1/toshinden2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/726e8792eaeeaf7902d954e92b0350ff15c4c9d31b2461e8cb212e9fc29ec769.builder"
+        },
+        {
+          "version": "0.5.0",
+          "api": 1,
+          "size": 1906555,
+          "sha256": "eb2c7e7b3139a437a4e3b9cb99ade40fd8aa8eb5768c61971c872b1fa48c1035",
+          "games": [
+            "Battle Arena Toshinden 2"
+          ],
+          "url": "https://github.com/openkumite/ok_toshinden2_pak_builder/releases/download/v0.5.0/toshinden2.builder",
+          "web": "https://download.openkumiteengine.dev/builders/eb2c7e7b3139a437a4e3b9cb99ade40fd8aa8eb5768c61971c872b1fa48c1035.builder"
+        },
+        {
           "version": "0.4.0",
           "api": 1,
           "size": 1889493,
@@ -1676,6 +1698,17 @@
       "id": "zero_divide",
       "repo": "openkumite/ok_zero_divide_pak_builder",
       "releases": [
+        {
+          "version": "0.7.5",
+          "api": 1,
+          "size": 1724789,
+          "sha256": "2f0adeca8860a7b8b44f49d244ab9aa636e220db2b4e436f6a0efa57b4b1902e",
+          "games": [
+            "Zero Divide"
+          ],
+          "url": "https://github.com/openkumite/ok_zero_divide_pak_builder/releases/download/v0.7.5/zero_divide.builder",
+          "web": "https://download.openkumiteengine.dev/builders/2f0adeca8860a7b8b44f49d244ab9aa636e220db2b4e436f6a0efa57b4b1902e.builder"
+        },
         {
           "version": "0.7.4",
           "api": 1,
